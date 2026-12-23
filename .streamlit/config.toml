@@ -1,0 +1,63 @@
+[server]
+enableStaticServing = true
+maxUploadSize = 20
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+showErrorDetails = "none"
+
+[theme]
+base = "dark"
+font = "Manrope"
+headingFont = "Manrope"
+baseRadius = "6px"
+baseFontSize = 15
+
+[[theme.fontFaces]]
+family = "Manrope"
+url = "app/static/manrope-latin-wght-normal.woff2"
+weight = "200 800"
+style = "normal"
+unicodeRange = "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+
+[[theme.fontFaces]]
+family = "Manrope"
+url = "app/static/manrope-latin-ext-wght-normal.woff2"
+weight = "200 800"
+style = "normal"
+unicodeRange = "U+0100-02BA, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0"
+
+[theme.dark]
+primaryColor = "#C9A24B"
+backgroundColor = "#0A1220"
+secondaryBackgroundColor = "#16243D"
+textColor = "#E8ECF4"
+borderColor = "#24344F"
+dataframeBorderColor = "#24344F"
+dataframeHeaderBackgroundColor = "#16243D"
+greenColor = "#26A69A"
+redColor = "#EF5350"
+
+[theme.dark.sidebar]
+backgroundColor = "#0D1728"
+secondaryBackgroundColor = "#16243D"
+borderColor = "#24344F"
+
+[theme.light]
+primaryColor = "#8A6718"
+backgroundColor = "#FAF7EF"
+secondaryBackgroundColor = "#F1ECDF"
+textColor = "#14213A"
+borderColor = "#DDD5C2"
+dataframeBorderColor = "#DDD5C2"
+dataframeHeaderBackgroundColor = "#F1ECDF"
+greenColor = "#0E8074"
+redColor = "#C93A37"
+
+[theme.light.sidebar]
+backgroundColor = "#F4EFE2"
+secondaryBackgroundColor = "#FFFDF8"
+borderColor = "#DDD5C2"
